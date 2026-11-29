@@ -1,0 +1,5 @@
+Test Case,Input,Expected Result,Actual Result,Status
+Travel FAQ Retrieval,What travel packages do you offer?,Agent retrieves relevant travel FAQ information,Relevant travel information returned,PASS
+Conversation Memory,Which package do you recommend?,Agent remembers the previous conversation,Agent uses previous conversation context,PASS
+Separate Customer Sessions,Ask a question using a new thread ID,New customer has a separate conversation,Separate conversation created,PASS
+Unknown Question,Do you offer trips to the Moon?,Agent does not invent information,Agent reports that information is unavailable,PASS
