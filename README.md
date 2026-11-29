@@ -10,11 +10,12 @@ Throughout this course, I am learning to build AI-powered applications and agent
 
 | Day | Topic | Work |
 |---|---|---|
-| Day 1 | First LLM API Call | Connected to an LLM using the Groq API and explored basic LLM interactions. |
-| Day 2 | System Prompts and Python | Built a Sweet Crumbs Home Bakery chatbot using system prompts, few-shot prompting, and Python basics. |
-| Day 3 | First Agent with LangChain | Built a bakery assistant using LangChain, prompt templates, memory, testing, and an agent demonstration. |
-| Day 4 | Tools, Function Calling and Structured Output | Explored building agents using Python tools, Pydantic structured outputs, and Google Sheets integration. |
-| Day 5 | Memory and RAG | Implemented PDF-based question answering using FAISS and embeddings. Built a Travel Agent with conversation memory and ChromaDB-based FAQ retrieval using LangGraph. |
+|  1 | First LLM API Call | Connected to an LLM using the Groq API and explored basic LLM interactions. |
+|  2 | System Prompts and Python | Built a Sweet Crumbs Home Bakery chatbot using system prompts, few-shot prompting, and Python basics. |
+|  3 | First Agent with LangChain | Built a bakery assistant using LangChain, prompt templates, memory, testing, and an agent demonstration. |
+|  4 | Tools, Function Calling and Structured Output | Explored building agents using Python tools, Pydantic structured outputs, and Google Sheets integration. |
+|  5 | Memory and RAG | Implemented PDF-based question answering using FAISS and embeddings. Built a Travel Agent with conversation memory and ChromaDB-based FAQ retrieval using LangGraph. |
+|  6 | LangGraph and Multi-Agent Orchestration | Explored LangGraph nodes, edges, shared state, conditional routing, and LLM-based intent classification. Practiced building task-specific agents and routing customer requests. |
 
 ## Technologies Used
 
@@ -31,6 +32,9 @@ Throughout this course, I am learning to build AI-powered applications and agent
 - PyMuPDF
 - Embeddings and Vector Search
 - Retrieval-Augmented Generation (RAG)
+- Multi-Agent Orchestration
+- Conditional Routing
+- TypedDict
 - CSV
 - Google Sheets
 
@@ -52,7 +56,10 @@ Throughout this course, I am learning to build AI-powered applications and agent
 │   └── Day 4 assignments and source code
 │
 ├── Day5/
-│   └── Day 5 assignments and source code  
+│   └── Day 5 assignments and source code
+│
+├── Day6/
+│   └── Day 6 assignments and source code
 │
 └── README.md
 ```
@@ -69,10 +76,12 @@ Throughout this course, I am learning to build AI-powered applications and agent
 - Understand conversation memory and knowledge retrieval.
 - Work with embeddings, vector databases, and semantic search.
 - Implement Retrieval-Augmented Generation (RAG).
+- Understand LangGraph nodes, edges, and shared state.
+- Implement conditional routing and multi-agent orchestration.
 - Build practical AI-powered applications.
 
 ## Author
 
-**CSE Student | AI and LLM Agent Learner**
+**25P35A0516 CSE Student | AI and LLM Agent Learner**
 
 This repository is updated regularly as I progress through the DriveReady OPC 2026 course.
