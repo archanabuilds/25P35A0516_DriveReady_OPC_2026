@@ -2,19 +2,21 @@
 
 ## Overview
 
-Day 5 focuses on implementing **Memory and Retrieval-Augmented Generation (RAG)** to build AI agents that can remember conversations and retrieve relevant information from external knowledge sources.
+Day 5 focuses on implementing **Memory and Retrieval-Augmented Generation (RAG)** to build AI applications that can retrieve information from external knowledge sources and remember conversations.
 
-As part of this task, two practical implementations were completed:
+This practical includes:
 1. PDF-based Question Answering using RAG.
-2. Travel Agent with Conversation Memory and RAG.
+2. A story-based PDF demonstration using `The_Little_Lantern.pdf`.
+3. A Travel Agent with Conversation Memory and RAG.
 
 ## Files Included
 
 | File | Description |
 |---|---|
 | `Day5_RAG_PDF_Demo.ipynb` | Demonstrates PDF text extraction, chunking, embeddings, FAISS vector search, and question answering using Groq. |
+| `The_Little_Lantern.pdf` | Story PDF used as the source document for the PDF RAG demonstration. |
 | `Day5_Travel_Agent_Memory_RAG.ipynb` | Implements a travel assistant with FAQ retrieval and conversation memory. |
-| `Day5_tests.csv` | Contains test cases and their results for evaluating the travel agent. |
+| `Day5_tests.csv` | Contains test cases and results for evaluating the travel agent. |
 | `business_facts.txt` | Contains travel business knowledge used by the FAQ retrieval system. |
 
 ## Technologies Used
@@ -32,17 +34,21 @@ As part of this task, two practical implementations were completed:
 
 ## Practical 1: PDF-Based RAG Demo
 
-This implementation allows users to ask questions about an uploaded PDF document.
+This implementation allows users to ask questions about information contained in an uploaded PDF document.
+
+### PDF Used
+
+`The_Little_Lantern.pdf`
 
 ### Workflow
 
-1. Upload a PDF document.
+1. Upload the PDF document.
 2. Extract text using PyMuPDF.
 3. Divide the extracted text into smaller chunks.
 4. Generate embeddings using Sentence Transformers.
 5. Store embeddings in a FAISS vector index.
-6. Retrieve relevant chunks based on the user's question.
-7. Generate an answer using the Groq LLM.
+6. Retrieve relevant text chunks based on the user's question.
+7. Generate an answer using the Groq LLM and retrieved context.
 
 ### Key Concepts
 
@@ -90,8 +96,9 @@ The test results are used to evaluate the agent's performance.
 2. Add your `GROQ_API_KEY` to Colab Secrets.
 3. Install the required dependencies.
 4. Run the notebook cells in order.
-5. Upload a PDF for the PDF RAG demonstration, or use the travel business knowledge base for the Travel Agent.
-6. Test the agent with different questions.
+5. Upload `The_Little_Lantern.pdf` when running the PDF RAG demonstration.
+6. Ask questions about the story to test document-based retrieval.
+7. Use the travel business knowledge base to test the Travel Agent.
 
 ## Limitations
 
